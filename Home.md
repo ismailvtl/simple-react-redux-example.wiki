@@ -7,4 +7,4 @@ Reducer, Store is within the App.js file itself to give a clear idea about the s
 Multiple components are created to show how the store can be accessed across various components.
 
 Screenshot:
-![Ismail Vittal Redux Example](https://imgur.com/CMkN673)
+![Ismail Vittal Redux Example](https://i.imgur.com/CMkN673.png)
